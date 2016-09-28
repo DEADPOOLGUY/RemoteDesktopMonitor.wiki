@@ -36,7 +36,7 @@
 
 ***
 # Scrum Meetings
-
+[Meetings](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Scrum-Meeting)
 ***
 #Communication
 
