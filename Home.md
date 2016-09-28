@@ -35,7 +35,7 @@
 # Sprint
 
 ***
-# Scrums
+# Scrum Meetings
 
 ***
 #Communication
