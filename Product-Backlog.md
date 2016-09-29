@@ -7,4 +7,8 @@
 ### Users Case
 ![user case](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/master/Usercase_all.JPG)
 ## 功能描述
-![功能描述](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/master/%E6%8D%95%E8%8E%B7.JPG)
+![功能描述](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/master/%E5%8A%9F%E8%83%BD%E6%8F%8F%E8%BF%B0.JPG)
+
+***
+## 功能优先级分级
+![优先级分级](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/master/%E4%BC%98%E5%85%88%E7%BA%A7.JPG)
