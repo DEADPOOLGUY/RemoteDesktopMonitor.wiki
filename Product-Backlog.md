@@ -4,7 +4,8 @@
 ## User Stories
 **本软件主要用在学校实验室。学生、老师、系统管理员将会拥有不同的功能，具体参考下面用例图**
 
-***
+***users case
+![user case](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/master/Usercase_all.JPG)
 ## 功能优先级分级
 &nbsp;&nbsp;**软件功能编号（Software Function）.功能名称**（描述）
 <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----优先级（I级最低，III最高）
