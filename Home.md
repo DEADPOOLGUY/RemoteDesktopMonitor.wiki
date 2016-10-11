@@ -29,11 +29,9 @@
 # Architecture and Design
 
 ***
-# Sprint
 
-***
 # Scrums
-
+[Scrum Meeting](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Scrum-Meeting)
 ***
 #Communication
 
