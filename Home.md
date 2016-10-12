@@ -36,6 +36,13 @@
 #Communication
 
 ***
+
+# Sprint
+[Sprint1](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Sprint1)
+[Sprint2](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Sprint2)
+[Sprint3](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Sprint3)
+
+***
 # Tools
 * ECLIPSE<br>
 * GITHUB FOR WINDOWS<br>
