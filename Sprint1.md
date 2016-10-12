@@ -20,7 +20,7 @@ time:<br>
 
 ***
 
-3.Developer:潘皓彬**<br>
+3.Developer:潘皓彬<br>
 goal:<br>
 * 数据库设计据库设计<br>
 
