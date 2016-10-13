@@ -27,7 +27,7 @@
 [Requirement Validation](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/wiki/Requirement-Validation)
 ***
 # Architecture and Design
-
+[Architecture and Design](https：//pan.baidu.com/s/1jH5Zhhc)
 ***
 
 # Scrums
