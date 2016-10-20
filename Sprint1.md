@@ -14,7 +14,7 @@ time:<br>
 Developer:余伟浩<br>
 goal:<br>
 * 教师端UI设计<br>
-* 文件发送与接受(一对一)<br>
+* 文件发送与接受(一对一)（2））<br>
 
 time:<br>
 * 1 week<br>
