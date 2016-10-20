@@ -25,6 +25,8 @@ time:<br>
 Developer:潘皓彬<br>
 goal:<br>
 * 完成学生端举手功能<br>
+* 优化服务器端界面<br>
+
 
 time: <br>
 * 2 week
