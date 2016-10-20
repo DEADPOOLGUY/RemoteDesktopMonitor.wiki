@@ -3,7 +3,6 @@
 **Developer:陈运达**<br>
 goal:<br>
 * 学生端UI设计<br>
-* 监控功能(一对一)<br>
 
 time:<br>
 * 1 week<br>
