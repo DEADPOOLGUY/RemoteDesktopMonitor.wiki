@@ -3,6 +3,8 @@
 **Developer:陈运达**<br>
 goal:<br>
 * 学生端UI设计<br>
+* 学生端截图实现<br>
+
 
 time:<br>
 * 1 week<br>
