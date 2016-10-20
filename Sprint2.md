@@ -2,7 +2,7 @@
 
 Developer:陈运达<br>
 goal:<br>
-* 学生端文件发送与接收功能<br>
+* 学生端文件发送与接收功能（一对一）<br>
 
 time:<br>
 * 1 week<br>
