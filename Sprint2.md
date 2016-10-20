@@ -23,7 +23,7 @@ time:<br>
 Developer:潘皓彬<br>
 goal:<br>
 * 设计wiki<br>
-*优化学生端界面<br>
+* 优化学生端界面<br>
 
 time: <br>
 * 1 week
