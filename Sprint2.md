@@ -2,7 +2,7 @@
 
 Developer:陈运达<br>
 goal:<br>
-* 学生端文件发送功能<br>
+* 学生端文件发送与接收功能<br>
 
 time:<br>
 * 1 week<br>
@@ -11,8 +11,9 @@ time:<br>
 
 Developer:余伟浩<br>
 goal:<br>
-* 教师端消息发送功能(一对一)<br>
-
+* 教师端消息发送与接收功能(一对一)<br>
+* 屏幕监控功能(一对一)<br>
+* 优化服务器界面<br>
 time:<br>
 * 1 week<br>
 
