@@ -7,4 +7,4 @@
 ### Users Case
 ![user case](https://github.com/DEADPOOLGUY/RemoteDesktopMonitor/blob/Client/usercase_1.png)
 ## 功能描述及功能优先级分级
-[功能描述及优先级](http://pan.baidu.com/s/1minUNuo)
+[功能描述及优先级](http://pan.baidu.com/s/1nvJbhgP)
